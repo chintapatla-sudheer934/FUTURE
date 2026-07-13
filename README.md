@@ -180,7 +180,7 @@ Add screenshots of your CRM application after deployment.
 
 ## Live Demo
 
-Add your deployed project link here.
+deployed project link here.
 
 ```
 https://future-3ghykj102-sudheer1182026.vercel.app/login

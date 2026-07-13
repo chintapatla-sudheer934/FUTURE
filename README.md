@@ -183,7 +183,7 @@ Add screenshots of your CRM application after deployment.
 deployed project link here.
 
 ```
-https://future-ten-blond.vercel.app/login
+https://future-fs-02-teal-tau.vercel.app/
 ```
 
 ## GitHub Repository

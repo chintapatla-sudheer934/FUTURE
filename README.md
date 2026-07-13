@@ -137,22 +137,28 @@ http://localhost:5173
 Add screenshots of your CRM application after deployment.
 
 - Login Page
-  <img width="1912" height="902" alt="Screenshot 2026-07-13 174553" src="https://github.com/user-attachments/assets/1faa3017-693b-48e4-9fc6-e30f9e4c851d" />
+  <img width="1912" height="902" alt="Screenshot 2026-07-13 174553" src="https://github.com/user-attachments/assets/9f8146b7-d40b-49f4-ac34-cf46badacbcd" />
+
 
 - Admin Dashboard
-  <img width="1896" height="906" alt="Screenshot 2026-07-13 174614" src="https://github.com/user-attachments/assets/fbd7e61e-cb00-426b-b8a2-69cad81ca08c" />
+  <img width="1896" height="906" alt="Screenshot 2026-07-13 174614" src="https://github.com/user-attachments/assets/74ad1876-0727-43a8-8f0f-cd904c7df3a8" />
+
 
 - Lead Management Page
-  <img width="1896" height="896" alt="Screenshot 2026-07-13 174645" src="https://github.com/user-attachments/assets/216748c4-5ede-4192-98bc-de57aec58f57" />
+ <img width="1896" height="896" alt="Screenshot 2026-07-13 174645" src="https://github.com/user-attachments/assets/03a1ea88-f822-45e5-a042-22d71629406a" />
+
 
 - Add Lead Form
-  <img width="1890" height="903" alt="Screenshot 2026-07-13 174659" src="https://github.com/user-attachments/assets/1546ba6d-7544-4847-b84e-dd0860f8aa43" />
+<img width="1890" height="903" alt="Screenshot 2026-07-13 174659" src="https://github.com/user-attachments/assets/24d0354f-c460-4286-bead-8cb560b4f4ba" />
+
 
 - Lead Details Page
-  <img width="1862" height="898" alt="Screenshot 2026-07-13 174725" src="https://github.com/user-attachments/assets/2a6ecc69-db7c-415c-ac13-c37cad95a0c7" />
+  <img width="1862" height="898" alt="Screenshot 2026-07-13 174725" src="https://github.com/user-attachments/assets/def1fd28-317c-4860-a0fc-100e7bead482" />
+
 
 - Analytics Dashboard
- <img width="1885" height="890" alt="Screenshot 2026-07-13 174736" src="https://github.com/user-attachments/assets/7273d96a-405a-48a4-81b6-919d774d335a" />
+<img width="1885" height="890" alt="Screenshot 2026-07-13 174736" src="https://github.com/user-attachments/assets/1a1010d4-ed95-4b5d-8584-b9f507dec8e8" />
+
 
 
 ## Live Demo

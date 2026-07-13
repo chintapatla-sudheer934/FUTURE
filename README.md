@@ -194,7 +194,7 @@ https://github.com/chintapatla-sudheer934/FUTURE_FS_02.git
 
 ## Author
 
-**Chinthapatla Sudheer**
+**Chintapatla Sudheer**
 
 - GitHub:https://github.com/chintapatla-sudheer934/FUTURE_FS_02.git
 - LinkedIn: https://www.linkedin.com/in/chintapatla-sudheer-naidu-b04353349/
